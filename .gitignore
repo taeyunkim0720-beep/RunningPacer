@@ -1,0 +1,9 @@
+# XcodeGen이 생성하는 산출물 (Mac에서 xcodegen generate로 재생성)
+*.xcodeproj
+
+# Xcode / macOS
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.DS_Store

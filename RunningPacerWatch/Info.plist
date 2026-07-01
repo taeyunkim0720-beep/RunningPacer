@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleName</key>
+	<string>RunningPacer</string>
+	<key>CFBundleDisplayName</key>
+	<string>페이서</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+
+	<!-- 단일 타겟 watchOS 앱 -->
+	<key>WKApplication</key>
+	<true/>
+
+	<!-- 운동 중 백그라운드 실행 유지 -->
+	<key>WKBackgroundModes</key>
+	<array>
+		<string>workout-processing</string>
+		<string>location</string>
+	</array>
+
+	<!-- 권한 사용 목적 설명 -->
+	<key>NSHealthShareUsageDescription</key>
+	<string>운동 중 심박수와 활동 데이터를 읽어 페이스 안내에 사용합니다.</string>
+	<key>NSHealthUpdateUsageDescription</key>
+	<string>운동 기록을 건강 앱에 저장합니다.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>운동 중 GPS로 거리와 페이스를 측정합니다.</string>
+</dict>
+</plist>
