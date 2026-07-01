@@ -24,7 +24,7 @@ targets:
       - path: RunningPacerWatch
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.example.RunningPacer.watchkitapp
+        PRODUCT_BUNDLE_IDENTIFIER: com.taeyunkim.runningpacer.watchkitapp
         INFOPLIST_FILE: RunningPacerWatch/Info.plist
         CODE_SIGN_ENTITLEMENTS: RunningPacerWatch/RunningPacer.entitlements
         GENERATE_INFOPLIST_FILE: NO

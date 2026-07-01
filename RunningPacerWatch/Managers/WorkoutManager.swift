@@ -450,7 +450,7 @@ final class WorkoutManager: NSObject, ObservableObject {
 
 /// 건강 앱 워크아웃 메타데이터 키 (앱 네임스페이스 접두)
 private enum MetadataKey {
-    private static let prefix = "com.example.RunningPacer."
+    private static let prefix = "com.taeyunkim.runningpacer."
     static func zoneTime(_ zone: Int) -> String { "\(prefix)timeInZoneSeconds.Z\(zone)" }
     static let maxHeartRate = prefix + "maxHeartRate"
     static let targetZone = prefix + "targetZone"

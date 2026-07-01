@@ -1,5 +1,5 @@
-# XcodeGen이 생성하는 산출물 (Mac에서 xcodegen generate로 재생성)
-*.xcodeproj
+# Xcode Cloud 가 스킴을 인식하도록 RunningPacer.xcodeproj 는 추적한다.
+# (CI 의 generate-project 워크플로가 project.yml 로부터 갱신)
 
 # Xcode / macOS
 build/
