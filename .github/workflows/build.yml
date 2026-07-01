@@ -12,7 +12,7 @@ jobs:
     runs-on: macos-14
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       # 러너에 설치된 최신 안정 Xcode 선택 (watchOS 10 SDK 포함)
       - name: Select Xcode
