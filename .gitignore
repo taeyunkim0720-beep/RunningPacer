@@ -7,3 +7,6 @@ DerivedData/
 *.xcuserstate
 xcuserdata/
 .DS_Store
+
+# Claude Code 로컬 설정 (머신 전용)
+.claude/settings.local.json
